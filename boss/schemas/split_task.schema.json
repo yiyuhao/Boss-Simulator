@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["is_story_done", "completed_task_indexes", "tasks"],
+  "properties": {
+    "is_story_done": {
+      "type": "boolean"
+    },
+    "completed_task_indexes": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    },
+    "tasks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "desc", "depend_on_task_indexes", "expected_deliverables"],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "desc": {
+            "type": "string"
+          },
+          "depend_on_task_indexes": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          },
+          "expected_deliverables": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

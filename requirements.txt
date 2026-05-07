@@ -1,0 +1,2 @@
+# boss-simulator 仅依赖 Python 标准库。
+# 此文件保留作为依赖声明的占位，Python >= 3.9 即可。

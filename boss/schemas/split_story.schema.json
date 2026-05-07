@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["new_stories"],
+  "properties": {
+    "new_stories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "type", "depend_on_story_indexes", "desc", "expected_deliverables"],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": ["feature", "bug"]
+          },
+          "depend_on_story_indexes": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          },
+          "desc": {
+            "type": "string"
+          },
+          "expected_deliverables": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
